@@ -1,0 +1,77 @@
+# =========================================
+# 🌐 TEMPLATE .gitignore UNTUK PROJECT WEBSITE
+# =========================================
+
+# Node modules (jangan pernah diupload ke GitHub)
+node_modules/
+
+# Build hasil produksi (dist, build, dll)
+dist/
+build/
+
+# Environment variables (file rahasia)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# File log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Folder cache & temporary
+.cache/
+.tmp/
+temp/
+__pycache__/
+
+# Output editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup dan archive
+*.bak
+*.zip
+*.rar
+*.tar
+*.gz
+
+# Testing
+coverage/
+*.lcov
+
+# React specific (jika pakai React)
+*.eslintcache
+*.tsbuildinfo
+
+# Next.js
+.next/
+out/
+
+# Remix
+.cache/
+build/
+
+# Vue
+/dist/
+
+# Svelte
+.svelte-kit/
+build/
+
+# Vite
+vite.config.ts.timestamp*
+vite.config.js.timestamp*
+
+# Optional: Git temporary
+.gitignore~
